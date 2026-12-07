@@ -1,0 +1,9 @@
+{
+  "name": "simkos-mysql",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SIMKOS — Sistem Informasi Manajemen Kos-kosan (Client-side Web Storage SPA + opsional endpoint sinkronisasi MySQL)",
+  "dependencies": {
+    "mysql2": "^3.14.3"
+  }
+}
